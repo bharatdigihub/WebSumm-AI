@@ -5,7 +5,7 @@ class WebSummAISidebar {
   constructor() {
     // Hardcoded Gemini API key for immediate use
     // TODO: Replace with your actual Gemini API key from Google AI Studio
-    this.GEMINI_API_KEY = 'AIzaSyCzJgOTZrqWFEy6Yv50rqtXIObaeJ0w-b4'; // Your actual API key
+    this.GEMINI_API_KEY = 'YOUR_GEMINI_API_KEY_HERE'; // Replace with your actual API key
     
     this.state = {
       apiKey: this.GEMINI_API_KEY, // Use hardcoded key by default

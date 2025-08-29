@@ -49,6 +49,14 @@ The extension features a professional sidebar interface with:
 1. Get a Gemini API key from [Google AI Studio](https://makersuite.google.com/app/apikey)
 2. Chrome browser with Developer mode enabled
 
+### ⚠️ Security Notice
+
+**IMPORTANT**: This repository contains placeholder API keys only. You must:
+- **Get your own API key** from Google AI Studio
+- **Replace** `YOUR_GEMINI_API_KEY_HERE` with your actual key
+- **Never commit** real API keys to version control
+- **Use** `.env.example` as a template for local development
+
 ### Steps
 
 1. **Download the Extension**

@@ -66,10 +66,12 @@ temp/
 tmp/
 *.tmp
 
-# API Keys (security)
+# API Keys (security) - NEVER COMMIT THESE!
 api_keys.txt
 config.json
 secrets.json
+.env.*
+!.env.example
 
 # Python
 __pycache__/

@@ -8,7 +8,7 @@ This is a Google Chrome extension built with React and the Gemini API that can s
 ## Technology Stack
 - Frontend: React
 - Styling: Tailwind CSS
-- API: Gemini API (gemini-2.5-flash-preview-05-20)
+- API: Gemini API (gemini-2.0-flash-exp)
 - State Management: React hooks (useState, useEffect)
 
 ## Project Status

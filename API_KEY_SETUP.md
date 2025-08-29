@@ -8,7 +8,7 @@
 
 3. **Create API Key**: Click "Create API Key" button
 
-4. **Copy Your Key**: Copy the generated API key (it will look like: `AIzaSyCzJgOTZrqWFEy6Yv50rqtXIObaeJ0w-b4`)
+4. **Copy Your Key**: Copy the generated API key (it will look like: `AIzaSyExample123abc-XYZ789_SampleKey456def`)
 
 ## Installing Your API Key
 
@@ -16,7 +16,7 @@
 
 2. **Find Line 5**: Look for this line:
    ```javascript
-   this.GEMINI_API_KEY = 'AIzaSyCzJgOTZrqWFEy6Yv50rqtXIObaeJ0w-b4'; // Replace this with your real API key
+   this.GEMINI_API_KEY = 'YOUR_GEMINI_API_KEY_HERE'; // Replace this with your real API key
    ```
 
 3. **Replace the Key**: Replace the placeholder key with your actual API key:
