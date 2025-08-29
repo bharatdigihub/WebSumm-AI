@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "WebSumm-AI",
+  "version": "1.0.0",
+  "description": "AI-powered webpage and YouTube video summarization using Gemini API",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "action": {
+    "default_title": "Toggle WebSumm-AI Sidebar"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js", "sidebar.js"],
+      "css": ["sidebar-structured.css"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["sidebar.html", "sidebar-structured.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
